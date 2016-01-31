@@ -1,0 +1,1 @@
+* HQL does not support unions, which was a problem for retrieving all actors, since they are split across two columns (actor1 and actor2).  Worked around it with 2 queries (selecting all actor1s and all actor2s) and then combining the results into a set in DAO code.
