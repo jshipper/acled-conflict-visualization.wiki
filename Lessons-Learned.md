@@ -1,1 +1,2 @@
 * HQL does not support unions, which was a problem for retrieving all actors, since they are split across two columns (actor1 and actor2).  Worked around it with 2 queries (selecting all actor1s and all actor2s) and then combining the results into a list (using list that comes back from one query, rather than creating a set) in DAO code.
+* JavaScript/HTML skills are rusty, hadn't created a UI from scratch in years.  To be proficient in AngularJS, should go through a tutorial and/or the developer guide.
