@@ -1,4 +1,5 @@
 * HQL does not support unions, which was a problem for retrieving all actors, since they are split across two columns (actor1 and actor2).  Worked around it with 2 queries (selecting all actor1s and all actor2s) and then combining the results into a list (using list that comes back from one query, rather than creating a set) in DAO code.
+* Test code had external dependency on MySQL. Intended to act more like an integration test, serve as closer proxy to production environment, but added some brittleness to the test code.
 * JavaScript/HTML skills are rusty, hadn't created a UI from scratch in years.  To be proficient in AngularJS, should go through a tutorial and/or the developer guide.
 * Couldn't figure out how to get Angular to handle error response from REST call properly.  According to documentation, supposed to get caught by callback function, but error thrown in Angular code and response.data is coming back as undefined.  Known Angular bug?
 * Docker is not as platform independent as one would hope.  Docker image of project works on Ubuntu 14.04.3, not on Windows 10.
